@@ -1,6 +1,6 @@
-# Prerequisites
+# Prerequisites yes
 #
-- JDK 17 
+- JDK 24 years
 - Maven 3.9 
 - MySQL 8
 
